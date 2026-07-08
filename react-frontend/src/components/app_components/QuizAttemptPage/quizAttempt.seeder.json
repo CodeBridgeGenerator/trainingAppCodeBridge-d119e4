@@ -1,0 +1,32 @@
+[
+    {
+        "trainerName": "ariff@cloudbasha.com",
+        "linkedQuizName": "Basics Quiz",
+        "startedAt": 46183,
+        "scoreAchieved": 0.6,
+        "isPassing": false,
+        "timeTakenMins": 8,
+        "answer": 2,
+        "submittedAt": 37037
+    },
+    {
+        "trainerName": "ariff@cloudbasha.com",
+        "linkedQuizName": "Basics Quiz",
+        "startedAt": 46184,
+        "scoreAchieved": 0.9,
+        "isPassing": true,
+        "timeTakenMins": 6,
+        "answer": 2,
+        "submittedAt": 37037
+    },
+    {
+        "trainerName": "ariff@cloudbasha.com",
+        "linkedQuizName": "Basics Quiz",
+        "startedAt": 46185,
+        "scoreAchieved": 0.85,
+        "isPassing": true,
+        "timeTakenMins": 11,
+        "answer": 2,
+        "submittedAt": 37037
+    }
+]

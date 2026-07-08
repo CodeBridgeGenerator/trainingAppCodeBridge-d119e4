@@ -1,0 +1,20 @@
+[
+    {
+        "lessonName": "Cybersecurity Awareness 101",
+        "title": "Phishing Basics Quiz",
+        "questionText": "An email asks for urgent credentials via a link. What do you do?",
+        "correctAnswerOption": "Report to IT Security",
+        "passingScoreRequired": 0.82,
+        "timeLimitMinutes": 30,
+        "adaptiveDifficulty": "Easy"
+    },
+    {
+        "lessonName": "Cybersecurity Awareness 101",
+        "title": "Phishing Basics Quiz",
+        "questionText": "Which of the following is an indicator of a phishing email?",
+        "correctAnswerOption": "All of the above",
+        "passingScoreRequired": "82%%",
+        "timeLimitMinutes": 30,
+        "adaptiveDifficulty": "Easy"
+    }
+]

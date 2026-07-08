@@ -1,0 +1,46 @@
+[
+    {
+        "moduleName": "Data Type",
+        "title": "Code Bridge",
+        "contentType": "What is Data Type",
+        "contentUrl": "dQw4w9WgXcQ",
+        "durationSeconds": "Is all necessary to put in database?",
+        "orderIndex": "Yes",
+        "passingScoreRequired": 0.8,
+        "lessonsOrder": 1,
+        "isDownloadable": "Yes"
+    },
+    {
+        "moduleName": "Data Type",
+        "title": "Code Bridge",
+        "contentType": "What is Boelean",
+        "contentUrl": "None",
+        "durationSeconds": "Is all necessary to put in database?",
+        "orderIndex": "Yes",
+        "passingScoreRequired": 0.8,
+        "lessonsOrder": 2,
+        "isDownloadable": "Yes"
+    },
+    {
+        "moduleName": "Data Type",
+        "title": "Code Bridge",
+        "contentType": "What is Object ID",
+        "contentUrl": "j58S6P2nU_0",
+        "durationSeconds": "Is all necessary to put in database?",
+        "orderIndex": "Yes",
+        "passingScoreRequired": 0.8,
+        "lessonsOrder": 3,
+        "isDownloadable": "Yes"
+    },
+    {
+        "moduleName": "Data Component",
+        "title": "Code Bridge",
+        "contentType": "What is Data Component",
+        "contentUrl": "j58S6P2nU_0",
+        "durationSeconds": "What is Chip stands for?",
+        "orderIndex": "Achievable",
+        "passingScoreRequired": 0.75,
+        "lessonsOrder": 4,
+        "isDownloadable": "Yes"
+    }
+]

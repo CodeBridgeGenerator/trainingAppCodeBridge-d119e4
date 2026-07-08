@@ -1,0 +1,14 @@
+[
+    {
+        "studentName": "Ariff",
+        "checkInTime": 0.5,
+        "checkInMethod": "qr",
+        "status": "active"
+    },
+    {
+        "studentName": "Ariff",
+        "checkInTime": 0.5,
+        "checkInMethod": "qr",
+        "status": "active"
+    }
+]

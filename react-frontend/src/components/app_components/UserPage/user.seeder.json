@@ -1,0 +1,42 @@
+[
+    {
+        "organizationName": "MSU",
+        "fullName": "Ariff Firdaus",
+        "email": "arifffirdaus18@gmail.com",
+        "role": "Student",
+        "isActive": "Active",
+        "accessToken": "Token",
+        "refreshToken": "Token",
+        "tokenExpiredAt": 46168,
+        "createdAt": 36933,
+        "lastSyncedAt": 36933
+    },
+    {
+        "organizationName": " MSU",
+        "fullName": "Ariff Firdaus",
+        "email": "arifffirdaus18@gmail.com",
+        "role": "Student",
+        "isActive": "Active",
+        "accessToken": "Token",
+        "refreshToken": "Token",
+        "tokenExpiredAt": 46168,
+        "createdAt": 36933,
+        "lastSyncedAt": 36933
+    },
+    {
+        "organizationName": "MSU",
+        "fullName": "Ariff Firdaus",
+        "email": "arifffirdaus18@gmail.com",
+        "role": "Student",
+        "isActive": "Active",
+        "accessToken": "Token",
+        "refreshToken": "Token",
+        "tokenExpiredAt": 46168,
+        "createdAt": 36933,
+        "lastSyncedAt": 36933
+    },
+    {
+        "organizationName": "MSU",
+        "fullName": "Ariff Firdaus"
+    }
+]

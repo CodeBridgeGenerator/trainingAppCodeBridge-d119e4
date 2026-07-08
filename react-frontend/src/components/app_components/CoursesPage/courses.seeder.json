@@ -1,0 +1,20 @@
+[
+    {
+        "instructorName": "Ariff",
+        "title": "What is code bridge",
+        "description": "Easy to learn",
+        "category": "Web Dev",
+        "level": "Easy",
+        "thumnailUrl": "www.coverleeter",
+        "status": "Active",
+        "createdAt": 46168,
+        "updatedAt": 46168,
+        "timeSlot": "12AM GMT 8+"
+    },
+    {
+        "instructorName": "Ariff",
+        "createdAt": 46168,
+        "updatedAt": 46168,
+        "timeSlot": "12AM GMT 8+"
+    }
+]

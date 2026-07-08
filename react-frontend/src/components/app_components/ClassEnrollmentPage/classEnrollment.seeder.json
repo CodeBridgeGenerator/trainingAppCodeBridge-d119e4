@@ -1,0 +1,29 @@
+[
+    {
+        "trainerName": "ariff@cloudbasha.com",
+        "courseName": "What is Data Type",
+        "enrollmentDate": 46174,
+        "progress": 0.5,
+        "courseStatus": "In Progress",
+        "finalGrade": "Pending",
+        "completedAt": 37037
+    },
+    {
+        "trainerName": "ariff@cloudbasha.com",
+        "courseName": "What is Data Type",
+        "enrollmentDate": 46175,
+        "progress": 1,
+        "courseStatus": "Completed",
+        "finalGrade": 0.85,
+        "completedAt": 37037
+    },
+    {
+        "trainerName": "ariff@cloudbasha.com",
+        "courseName": "What is Data Type",
+        "enrollmentDate": 46188,
+        "progress": 0,
+        "courseStatus": "Not Started",
+        "finalGrade": "Pending",
+        "completedAt": 37037
+    }
+]

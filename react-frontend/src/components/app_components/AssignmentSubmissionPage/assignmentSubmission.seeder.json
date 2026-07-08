@@ -1,0 +1,20 @@
+[
+    {
+        "trainerName": "ariff@cloudbasha.com",
+        "assignmentTitle": "HTML/CSS Landing Page",
+        "submissionDate": 46187,
+        "fileUrl": "https://github.com/alice-codes/my-landing-page",
+        "gradeGiven": 95,
+        "instructorFeedback": "Clean layout and great use of CSS grid!",
+        "plagiarismScore": 1
+    },
+    {
+        "trainerName": "ariff@cloudbasha.com",
+        "assignmentTitle": "HTML/CSS Landing Page",
+        "submissionDate": 46188,
+        "fileUrl": "https://github.com/bobmillerv2/project-one",
+        "gradeGiven": 40,
+        "instructorFeedback": "Repository is empty. Please push your code and resubmit.",
+        "plagiarismScore": 1
+    }
+]

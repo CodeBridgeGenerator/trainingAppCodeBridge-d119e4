@@ -1,0 +1,24 @@
+[
+    {
+        "courseName": "What is Code bridge",
+        "instructorName": "Ariff",
+        "title": "What is code bridge",
+        "scheduledAt": 46168,
+        "durationMinutes": 30,
+        "meetingUrl": "zzz",
+        "qrToken": "zz",
+        "qrExpiredAt": 37037,
+        "status": "Active"
+    },
+    {
+        "courseName": "What is Code bridge",
+        "instructorName": "Ariff",
+        "title": "What is code bridge",
+        "scheduledAt": 46168,
+        "durationMinutes": 30,
+        "meetingUrl": "zzz",
+        "qrToken": "zz",
+        "qrExpiredAt": 37037,
+        "status": "Active"
+    }
+]
